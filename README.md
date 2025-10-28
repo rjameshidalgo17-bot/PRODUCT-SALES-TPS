@@ -32,10 +32,15 @@ To promote teamwork and proper version tracking through Git branching and mergin
 ## Features / Functionality
 
 Add Student Record	Users can input and save new student details into the database.
+
 Edit and Update Records	Modify existing student information when needed.
+
 Delete Records	Remove outdated or incorrect entries from the system.
+
 View Student List	Display all student data in a clean and organized table format.
+
 Search Function	Quickly find a specific student using keywords or ID numbers.
+
 User Authentication	Login system for admin users to secure data.
 
 ## Installation Instructions
